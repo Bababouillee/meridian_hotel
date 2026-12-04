@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Meridian Hotel | London</title>
+<meta name="description" content="A calm boutique hotel stay in the heart of London.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--c:#1E242B;--g:#C59B6D;--a:#F8F7F4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--c);font:16px/1.6 Inter,Arial,sans-serif}h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.15;margin:0 0 1rem}h2{font-size:clamp(2rem,5vw,3rem)}h3{font-size:1.25rem}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.header{height:72px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 5%;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #0002}.brand{display:flex;align-items:center;gap:10px;font-weight:700}.brand img{height:36px;width:auto}.toggle{border:0;background:none;font-size:1.7rem;color:var(--c)}nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;padding:1rem 5%;gap:1rem;flex-direction:column}nav.open{display:flex}.gold{border:0;background:var(--g);color:#fff;padding:.75rem 1.2rem;font-weight:600}.hero{height:75vh;min-height:480px;max-height:720px;position:relative;overflow:hidden;background:var(--c)}.slide{position:absolute;inset:0;opacity:0;transition:opacity .6s}.slide.active{opacity:1}.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.overlay{position:absolute;inset:0;background:rgba(30,36,43,.48);z-index:1}.hero-copy{position:absolute;z-index:2;top:50%;left:8%;right:8%;transform:translateY(-50%);max-width:650px;color:#fff}.hero-copy h1,.hero-copy h2,.hero-copy h3{color:#fff}.hero-copy p{color:#F8F7F4}.arrow{position:absolute;z-index:3;top:50%;background:#1e242bcc;color:#fff;border:1px solid #fff8;font-size:2rem;width:42px;height:48px}.prev{left:1rem}.next{right:1rem}.dots{position:absolute;z-index:3;bottom:1.5rem;left:50%;transform:translateX(-50%);display:flex;gap:.5rem}.dot{width:11px;height:11px;border:1px solid #fff;border-radius:50%;background:none}.dot.active{background:var(--g)}.section{padding:5rem 5%}.alt{background:var(--a)}.heading{text-align:center;max-width:700px;margin:0 auto 2.5rem}.grid{display:grid;gap:1.5rem}.card{background:#fff}.card img{width:100%;height:230px;object-fit:cover;display:block}.card-body{padding:1.5rem}.icon{font-size:2rem;color:var(--g)}.amenity{text-align:center}.quote{background:var(--a);padding:1.5rem;margin:0;font-family:"Playfair Display",Georgia,serif}.quote cite{display:block;margin-top:1rem;font:600 .85rem Inter}.gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.75rem}.gallery-grid button{border:0;padding:0;background:none}.gallery-grid img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.footer{background:var(--c);color:#F8F7F4;padding:4rem 5%}.footer h2,.footer h3,.footer a{color:#fff}.socials{display:flex;gap:1rem;font-size:1.5rem}.modal,.lightbox{position:fixed;inset:0;z-index:20;background:#1e242bcc;display:grid;place-items:center;padding:1rem}.modal[hidden],.lightbox[hidden]{display:none}.panel{position:relative;background:#fff;color:var(--c);padding:2rem;width:min(100%,480px)}.close{position:absolute;right:1rem;top:.4rem;border:0;background:none;font-size:2rem}.panel label{display:block;margin:1rem 0}.panel input,.panel select{display:block;width:100%;padding:.7rem;margin-top:.3rem;border:1px solid #ccd0d2}.lightbox img{max-width:95%;max-height:85vh}@media(min-width:700px){.toggle{display:none}nav{display:flex;position:static;flex-direction:row;align-items:center;padding:0}.room-grid,.review-grid{grid-template-columns:repeat(3,1fr)}.amenity-grid{grid-template-columns:repeat(4,1fr)}.gallery-grid{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="#top" aria-label="The Meridian Hotel home">
+    <img src="logo.png" alt="The Meridian Hotel logo">
+    <span>The Meridian Hotel</span>
+  </a>
+  <button class="toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav aria-label="Main navigation">
+    <a href="#rooms">Rooms</a>
+    <a href="#amenities">Amenities</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+    <button class="gold book" data-room="The Classic King">Book a Stay</button>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="Hotel highlights">
+    <article class="slide active">
+      <img src="hero-1.jpg" alt="Quiet hotel bedroom with natural oak furnishings">
+      <div class="overlay"></div>
+      <div class="hero-copy">
+        <h1>Quiet Comfort in the Heart of the City</h1>
+        <p>Warm natural oak, soft daylight, and calm hospitality steps away from the main square.</p>
+        <a class="gold" href="#rooms">Explore Rooms</a>
+      </div>
+    </article>
+    <article class="slide">
+      <img src="hero-2.jpg" alt="Hotel courtyard lounge prepared for breakfast">
+      <div class="overlay"></div>
+      <div class="hero-copy">
+        <h2>Designed for Unhurried Mornings</h2>
+        <p>Start your day with freshly roasted specialty coffee and warm pastries in our courtyard lounge.</p>
+        <a class="gold" href="#amenities">View Amenities</a>
+      </div>
+    </article>
+    <article class="slide">
+      <img src="hero-3.jpg" alt="Elegant hotel suite with workspace and seating">
+      <div class="overlay"></div>
+      <div class="hero-copy">
+        <h2>Your Base for Work and Rest</h2>
+        <p>Soundproofed suites, dedicated oak desks, and round-the-clock digital concierge access.</p>
+        <button class="gold book" data-room="The Corner Terrace Suite">Reserve Now</button>
+      </div>
+    </article>
+    <button class="arrow prev" aria-label="Previous slide">‹</button>
+    <button class="arrow next" aria-label="Next slide">›</button>
+    <div class="dots" aria-label="Slide selection"></div>
+  </section>
+
+  <section id="rooms" class="section alt">
+    <div class="heading">
+      <h2>Rooms &amp; Suites</h2>
+      <p>Three thoughtfully arranged room tiers tailored for solo travelers, weekend guests, and extended stays.</p>
+    </div>
+    <div class="grid room-grid">
+      <article class="card">
+        <img src="room-classic.jpg" alt="The Classic King room" loading="lazy">
+        <div class="card-body"><h3>The Classic King — €115 / night</h3>
+        <p>A bright 24 m² retreat featuring a plush king bed, acoustic double-glazed windows, a rainfall shower, and a compact oak writing desk.</p>
+        <button class="gold book" data-room="The Classic King">Select Room</button></div>
+      </article>
+      <article class="card">
+        <img src="room-deluxe.jpg" alt="The Meridian Deluxe room" loading="lazy">
+        <div class="card-body"><h3>The Meridian Deluxe — €155 / night</h3>
+        <p>Spanning 32 m² with courtyard views, a lounge reading chair, an in-room espresso station, and warm dimmable architectural lighting.</p>
+        <button class="gold book" data-room="The Meridian Deluxe">Select Room</button></div>
+      </article>
+      <article class="card">
+        <img src="room-suite.jpg" alt="The Corner Terrace Suite" loading="lazy">
+        <div class="card-body"><h3>The Corner Terrace Suite — €210 / night</h3>
+        <p>Our 46 m² top-floor residence offering a private furnished balcony, a separate seating area, a deep soaking tub, and daily breakfast.</p>
+        <button class="gold book" data-room="The Corner Terrace Suite">Select Room</button></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="amenities" class="section">
+    <div class="heading"><h2>Included With Every Stay</h2></div>
+    <div class="grid amenity-grid">
+      <article class="amenity"><span class="icon">⌑</span><h3>Keyless Mobile Check-In</h3><p>Bypass the front desk and unlock your room directly from your smartphone upon arrival.</p></article>
+      <article class="amenity"><span class="icon">⌁</span><h3>Fiber-Optic Wi-Fi</h3><p>Symmetric 1 Gbps wireless coverage across every bedroom, lounge, and courtyard table.</p></article>
+      <article class="amenity"><span class="icon">✦</span><h3>Artisan Morning Table</h3><p>Local sourdough, farm eggs, and single-origin espresso served daily from 07:00 to 10:30.</p></article>
+      <article class="amenity"><span class="icon">⌂</span><h3>24/7 Lounge &amp; Library</h3><p>Complimentary herbal teas, sparkling water, and curated design books available all evening.</p></article>
+    </div>
+
+    <div class="heading" style="margin-top:5rem"><h2>Guest Impressions</h2></div>
+    <div class="grid review-grid">
+      <blockquote class="quote">“The sound insulation is remarkable. Even with the central avenue outside, I slept nine hours straight and woke up to the best espresso in town.”<cite>Elena M., Architect</cite></blockquote>
+      <blockquote class="quote">“Clean lines, zero clutter, and fast Wi-Fi that handled back-to-back video calls without a single drop. My go-to address for work trips.”<cite>David K., Product Designer</cite></blockquote>
+      <blockquote class="quote">“Every detail feels calm and unpretentious, from the crisp linen bedding to the quiet courtyard terrace. We extended our stay by an extra night.”<cite>Claire &amp; Thomas R., Travelers</cite></blockquote>
+    </div>
+  </section>
+  <section id="gallery" class="section alt">
+    <div class="heading">
+      <h2>Inside The Meridian</h2>
+      <p>A closer look at our interiors, morning table, and evening lounge.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <button type="button" aria-label="Enlarge gallery image">
+        <img src="gallery-1.jpg" alt="Meridian hotel interior" loading="lazy">
+      </button>
+      <button type="button" aria-label="Enlarge gallery image">
+        <img src="gallery-2.jpg" alt="Hotel morning table" loading="lazy">
+      </button>
+      <button type="button" aria-label="Enlarge gallery image">
+        <img src="gallery-3.jpg" alt="Meridian lounge seating" loading="lazy">
+      </button>
+      <button type="button" aria-label="Enlarge gallery image">
+        <img src="gallery-4.jpg" alt="Boutique hotel bedroom" loading="lazy">
+      </button>
+      <button type="button" aria-label="Enlarge gallery image">
+        <img src="gallery-5.jpg" alt="Hotel courtyard detail" loading="lazy">
+      </button>
+      <button type="button" aria-label="Enlarge gallery image">
+        <img src="gallery-6.jpg" alt="Evening lounge atmosphere" loading="lazy">
+      </button>
+    </div>
+  </section>
+</main>
+
+<footer id="contact" class="footer">
+  <h2>The Meridian Hotel</h2>
+  <p>24 Queen's Gate, Kensington, London SW7 5HR</p>
+  <p><a href="tel:+442079460821">+44 20 7946 0821</a></p>
+  <p><a href="mailto:stay@themeridianhotel.co.uk">stay@themeridianhotel.co.uk</a></p>
+  <p>Reception &amp; Lounge: Open 24 Hours</p>
+
+  <div class="socials" aria-label="Social media links">
+    <a href="#" aria-label="Instagram">◎</a>
+    <a href="#" aria-label="Facebook">f</a>
+    <a href="#" aria-label="X">𝕏</a>
+  </div>
+
+  <p>© 2026 The Meridian Hotel. All rights reserved.</p>
+</footer>
+
+<div class="modal" id="booking-modal" hidden>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+    <button class="close" type="button" data-close aria-label="Close booking form">×</button>
+    <h2 id="booking-title">Book a Stay</h2>
+
+    <form id="booking-form">
+      <label>
+        Room
+        <select id="room-choice">
+          <option>The Classic King</option>
+          <option>The Meridian Deluxe</option>
+          <option>The Corner Terrace Suite</option>
+        </select>
+      </label>
+
+      <label>
+        Name
+        <input type="text" required>
+      </label>
+
+      <label>
+        Email
+        <input type="email" required>
+      </label>
+
+      <label>
+        Arrival
+        <input type="date" required>
+      </label>
+
+      <button class="gold" type="submit">Request Reservation</button>
+    </form>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="close" type="button" data-close aria-label="Close enlarged image">×</button>
+  <img id="lightbox-image" alt="">
+</div>
+<script>
+const slides = [...document.querySelectorAll(".slide")];
+const dotsBox = document.querySelector(".dots");
+let current = 0;
+let timer;
+
+slides.forEach((_, index) => {
+  const dot = document.createElement("button");
+  dot.className = "dot" + (index === 0 ? " active" : "");
+  dot.type = "button";
+  dot.setAttribute("aria-label", "Show slide " + (index + 1));
+  dot.addEventListener("click", () => showSlide(index));
+  dotsBox.appendChild(dot);
+});
+
+const dots = [...document.querySelectorAll(".dot")];
+
+function showSlide(index) {
+  current = (index + slides.length) % slides.length;
+  slides.forEach((slide, i) => slide.classList.toggle("active", i === current));
+  dots.forEach((dot, i) => dot.classList.toggle("active", i === current));
+}
+
+function restartCarousel() {
+  clearInterval(timer);
+  timer = setInterval(() => showSlide(current + 1), 5000);
+}
+
+document.querySelector(".prev").addEventListener("click", () => {
+  showSlide(current - 1);
+  restartCarousel();
+});
+
+document.querySelector(".next").addEventListener("click", () => {
+  showSlide(current + 1);
+  restartCarousel();
+});
+
+restartCarousel();
+
+const toggle = document.querySelector(".toggle");
+const nav = document.querySelector("nav");
+
+toggle.addEventListener("click", () => {
+  const isOpen = nav.classList.toggle("open");
+  toggle.setAttribute("aria-expanded", isOpen);
+  toggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+});
+
+document.querySelectorAll("nav a").forEach(link => {
+  link.addEventListener("click", () => {
+    nav.classList.remove("open");
+    toggle.setAttribute("aria-expanded", "false");
+  });
+});
+
+const bookingModal = document.querySelector("#booking-modal");
+const roomChoice = document.querySelector("#room-choice");
+
+document.querySelectorAll(".book").forEach(button => {
+  button.addEventListener("click", () => {
+    roomChoice.value = button.dataset.room;
+    bookingModal.hidden = false;
+    document.body.style.overflow = "hidden";
+  });
+});
+
+const lightbox = document.querySelector("#lightbox");
+const lightboxImage = document.querySelector("#lightbox-image");
+
+document.querySelectorAll(".gallery-grid button").forEach(button => {
+  button.addEventListener("click", () => {
+    const image = button.querySelector("img");
+    lightboxImage.src = image.src;
+    lightboxImage.alt = image.alt;
+    lightbox.hidden = false;
+    document.body.style.overflow = "hidden";
+  });
+});
+
+function closeModals() {
+  bookingModal.hidden = true;
+  lightbox.hidden = true;
+  document.body.style.overflow = "";
+}
+
+document.querySelectorAll("[data-close]").forEach(button => {
+  button.addEventListener("click", closeModals);
+});
+
+[bookingModal, lightbox].forEach(modal => {
+  modal.addEventListener("click", event => {
+    if (event.target === modal) closeModals();
+  });
+});
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") closeModals();
+});
+
+document.querySelector("#booking-form").addEventListener("submit", event => {
+  event.preventDefault();
+  alert("Thank you. Your reservation request has been received.");
+  closeModals();
+});
+</script>
+</body>
+</html>
